@@ -1,7 +1,5 @@
 # trace-lab
 
-_Built with AI assistance._
-
 A small FastAPI service with traces, metrics, a Grafana dashboard and SLO
 burn-rate alerts, plus tests that check each of those pieces against the
 others. The point is the checking: the dashboard queries are tested against the
